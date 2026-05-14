@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 255 255 255;
+    --foreground: 17 24 39;
+    --card: 255 255 255;
+    --card-foreground: 17 24 39;
+    --popover: 255 255 255;
+    --popover-foreground: 17 24 39;
+    --primary: 26 86 219;
+    --primary-foreground: 255 255 255;
+    --secondary: 244 245 247;
+    --secondary-foreground: 17 24 39;
+    --muted: 244 245 247;
+    --muted-foreground: 107 114 128;
+    --accent: 244 245 247;
+    --accent-foreground: 17 24 39;
+    --destructive: 239 68 68;
+    --destructive-foreground: 255 255 255;
+    --border: 229 236 240;
+    --input: 229 236 240;
+    --ring: 26 86 219;
+  }
+
+  .dark {
+    --background: 10 12 15;
+    --foreground: 244 245 247;
+    --card: 17 19 24;
+    --card-foreground: 244 245 247;
+    --popover: 17 19 24;
+    --popover-foreground: 244 245 247;
+    --primary: 26 86 219;
+    --primary-foreground: 255 255 255;
+    --secondary: 30 40 50;
+    --secondary-foreground: 244 245 247;
+    --muted: 30 40 50;
+    --muted-foreground: 139 148 166;
+    --accent: 30 40 50;
+    --accent-foreground: 244 245 247;
+    --destructive: 239 68 68;
+    --destructive-foreground: 255 255 255;
+    --border: 30 34 41;
+    --input: 30 34 41;
+    --ring: 26 86 219;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
