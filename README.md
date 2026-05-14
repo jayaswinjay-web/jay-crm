@@ -11,6 +11,11 @@
   </p>
 </div>
 
+![License](https://img.shields.io/github/license/jayaswinjay-web/jay-crm?style=flat&color=1a8a7a)
+![Last Commit](https://img.shields.io/github/last-commit/jayaswinjay-web/jay-crm?style=flat&color=1a8a7a)
+![CI](https://github.com/jayaswinjay-web/jay-crm/actions/workflows/ci.yml/badge.svg)
+![GitHub Repo](https://img.shields.io/github/repo-size/jayaswinjay-web/jay-crm?style=flat&color=1a8a7a)
+
 ## Overview
 
 JAY CRM is a modern Customer Relationship Management platform built with Next.js, TypeScript, and Prisma. Designed for small to medium businesses to manage leads, contacts, sales pipelines, and customer interactions efficiently.
